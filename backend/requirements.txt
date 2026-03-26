@@ -6,4 +6,4 @@ networkx==3.2.1
 google-genai==1.68.0
 pytest==7.4.3
 hypothesis==6.92.1
-httpx==0.26.0
+httpx>=0.28.1
